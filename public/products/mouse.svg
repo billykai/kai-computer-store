@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#E8F5FF"/>
+  <circle cx="970" cy="160" r="170" fill="#7CE3D5" fill-opacity="0.35"/>
+  <circle cx="210" cy="720" r="220" fill="#3BB0FF" fill-opacity="0.18"/>
+  <rect x="455" y="170" width="290" height="510" rx="145" fill="#08111F"/>
+  <path d="M600 170V420" stroke="#3BB0FF" stroke-width="18"/>
+  <rect x="555" y="278" width="90" height="112" rx="45" fill="#F5F9FF" fill-opacity="0.16"/>
+  <text x="100" y="145" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="58" font-weight="700">Wireless Mouse</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#EEF8FF"/>
+  <rect x="130" y="320" width="940" height="230" rx="38" fill="#16324F"/>
+  <rect x="185" y="360" width="120" height="110" rx="16" fill="#08111F"/>
+  <rect x="335" y="360" width="120" height="110" rx="16" fill="#08111F"/>
+  <rect x="485" y="360" width="120" height="110" rx="16" fill="#08111F"/>
+  <rect x="635" y="360" width="120" height="110" rx="16" fill="#08111F"/>
+  <rect x="785" y="360" width="120" height="110" rx="16" fill="#08111F"/>
+  <rect x="935" y="360" width="80" height="110" rx="16" fill="#08111F"/>
+  <path d="M205 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M315 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M425 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M535 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M645 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M755 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M865 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M975 550V605" stroke="#7CE3D5" stroke-width="18" stroke-linecap="round"/>
+  <text x="140" y="190" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="58" font-weight="700">DDR5 Memory</text>
+</svg>

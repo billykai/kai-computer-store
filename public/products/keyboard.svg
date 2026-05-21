@@ -1,0 +1,28 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F4FBFF"/>
+  <rect x="135" y="250" width="930" height="400" rx="36" fill="#08111F"/>
+  <rect x="170" y="285" width="860" height="330" rx="24" fill="#16324F"/>
+  <g fill="#E8F5FF">
+    <rect x="205" y="320" width="70" height="58" rx="12"/>
+    <rect x="290" y="320" width="70" height="58" rx="12"/>
+    <rect x="375" y="320" width="70" height="58" rx="12"/>
+    <rect x="460" y="320" width="70" height="58" rx="12"/>
+    <rect x="545" y="320" width="70" height="58" rx="12"/>
+    <rect x="630" y="320" width="70" height="58" rx="12"/>
+    <rect x="715" y="320" width="70" height="58" rx="12"/>
+    <rect x="800" y="320" width="70" height="58" rx="12"/>
+    <rect x="885" y="320" width="70" height="58" rx="12"/>
+    <rect x="205" y="400" width="120" height="58" rx="12"/>
+    <rect x="340" y="400" width="70" height="58" rx="12"/>
+    <rect x="425" y="400" width="70" height="58" rx="12"/>
+    <rect x="510" y="400" width="70" height="58" rx="12"/>
+    <rect x="595" y="400" width="70" height="58" rx="12"/>
+    <rect x="680" y="400" width="70" height="58" rx="12"/>
+    <rect x="765" y="400" width="70" height="58" rx="12"/>
+    <rect x="850" y="400" width="105" height="58" rx="12"/>
+    <rect x="205" y="480" width="90" height="58" rx="12"/>
+    <rect x="310" y="480" width="470" height="58" rx="12"/>
+    <rect x="795" y="480" width="160" height="58" rx="12"/>
+  </g>
+  <text x="105" y="165" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="58" font-weight="700">Mechanical Keyboard</text>
+</svg>

@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background:
+    radial-gradient(circle at top right, rgba(59, 176, 255, 0.16), transparent 24%),
+    radial-gradient(circle at left center, rgba(124, 227, 213, 0.12), transparent 28%),
+    linear-gradient(180deg, #07101d 0%, #0d1726 45%, #eef5ff 45%, #eef5ff 100%);
+  min-height: 100vh;
+}
+
+.page-shell {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass-panel {
+  @apply rounded-3xl border border-white/10 bg-white/10 shadow-card backdrop-blur;
+}
+
+.soft-card {
+  @apply rounded-3xl border border-slate-200 bg-white shadow-card;
+}
+
+.section-title {
+  @apply text-2xl font-semibold tracking-tight text-slate-950 sm:text-3xl;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-400;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50;
+}
+
+.input-field {
+  @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-950 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-200;
+}
+
+.status-pill {
+  @apply inline-flex rounded-full px-3 py-1 text-xs font-semibold;
+}

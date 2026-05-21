@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F1F8FF"/>
+  <rect x="170" y="150" width="860" height="500" rx="32" fill="#08111F"/>
+  <rect x="205" y="185" width="790" height="430" rx="18" fill="url(#paint0_linear_1_2)"/>
+  <path d="M480 725H720" stroke="#16324F" stroke-width="32" stroke-linecap="round"/>
+  <path d="M600 650V725" stroke="#16324F" stroke-width="28" stroke-linecap="round"/>
+  <text x="100" y="105" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="58" font-weight="700">IPS Gaming Monitor</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="205" y1="185" x2="995" y2="615" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3BB0FF"/>
+      <stop offset="1" stop-color="#7CE3D5"/>
+    </linearGradient>
+  </defs>
+</svg>

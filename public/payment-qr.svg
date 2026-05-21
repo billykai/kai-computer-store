@@ -1,0 +1,43 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" rx="48" fill="white"/>
+  <rect x="120" y="120" width="960" height="960" rx="40" fill="#F4FAFF" stroke="#D7E9F7" stroke-width="18"/>
+  <rect x="190" y="190" width="210" height="210" rx="24" fill="#08111F"/>
+  <rect x="246" y="246" width="98" height="98" rx="16" fill="white"/>
+  <rect x="800" y="190" width="210" height="210" rx="24" fill="#08111F"/>
+  <rect x="856" y="246" width="98" height="98" rx="16" fill="white"/>
+  <rect x="190" y="800" width="210" height="210" rx="24" fill="#08111F"/>
+  <rect x="246" y="856" width="98" height="98" rx="16" fill="white"/>
+  <g fill="#16324F">
+    <rect x="480" y="220" width="70" height="70" rx="10"/>
+    <rect x="585" y="220" width="70" height="70" rx="10"/>
+    <rect x="690" y="220" width="70" height="70" rx="10"/>
+    <rect x="480" y="325" width="70" height="70" rx="10"/>
+    <rect x="690" y="325" width="70" height="70" rx="10"/>
+    <rect x="480" y="455" width="70" height="70" rx="10"/>
+    <rect x="585" y="455" width="70" height="70" rx="10"/>
+    <rect x="690" y="455" width="70" height="70" rx="10"/>
+    <rect x="220" y="480" width="70" height="70" rx="10"/>
+    <rect x="325" y="480" width="70" height="70" rx="10"/>
+    <rect x="430" y="560" width="70" height="70" rx="10"/>
+    <rect x="535" y="560" width="70" height="70" rx="10"/>
+    <rect x="640" y="560" width="70" height="70" rx="10"/>
+    <rect x="745" y="560" width="70" height="70" rx="10"/>
+    <rect x="850" y="560" width="70" height="70" rx="10"/>
+    <rect x="955" y="560" width="70" height="70" rx="10"/>
+    <rect x="480" y="665" width="70" height="70" rx="10"/>
+    <rect x="690" y="665" width="70" height="70" rx="10"/>
+    <rect x="800" y="665" width="70" height="70" rx="10"/>
+    <rect x="910" y="665" width="70" height="70" rx="10"/>
+    <rect x="430" y="770" width="70" height="70" rx="10"/>
+    <rect x="535" y="770" width="70" height="70" rx="10"/>
+    <rect x="640" y="770" width="70" height="70" rx="10"/>
+    <rect x="745" y="770" width="70" height="70" rx="10"/>
+    <rect x="850" y="770" width="70" height="70" rx="10"/>
+    <rect x="955" y="770" width="70" height="70" rx="10"/>
+    <rect x="430" y="875" width="70" height="70" rx="10"/>
+    <rect x="640" y="875" width="70" height="70" rx="10"/>
+    <rect x="850" y="875" width="70" height="70" rx="10"/>
+    <rect x="955" y="875" width="70" height="70" rx="10"/>
+  </g>
+  <text x="600" y="1110" text-anchor="middle" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="44" font-weight="700">Sample QR Payment</text>
+</svg>

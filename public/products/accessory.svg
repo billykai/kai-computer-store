@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F3FBFF"/>
+  <rect x="185" y="260" width="830" height="380" rx="44" fill="#16324F"/>
+  <rect x="270" y="335" width="660" height="220" rx="32" fill="#08111F"/>
+  <rect x="340" y="395" width="130" height="100" rx="18" fill="#7CE3D5"/>
+  <rect x="525" y="395" width="130" height="100" rx="18" fill="#3BB0FF"/>
+  <rect x="710" y="395" width="130" height="100" rx="18" fill="#E8F5FF"/>
+  <text x="130" y="180" fill="#16324F" font-family="Segoe UI, sans-serif" font-size="58" font-weight="700">Dock &amp; Accessories</text>
+</svg>
